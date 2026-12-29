@@ -1,12 +1,20 @@
 # PyFeed Lab · Independent Python backend developer
 
-I fix Python jobs that miss records, connect REST APIs and investigate payment mismatches. I work from a failing example through a tested patch and a written handoff.
+I fix failed data imports, connect REST APIs and automate alerts. I deliver a reproducible test, a focused change and a recovery guide.
 
 [Portfolio](https://pandevweb3.github.io/market-data-lab/) · [One-page CV](https://pandevweb3.github.io/market-data-lab/PyFeed-Lab-Resume.pdf) · [Services and estimates](https://pandevweb3.github.io/market-data-lab/#services) · [Contact on CryptoJobsList](https://cryptojobslist.com/@pyfeedlab)
 
-## Try a live check
+## Can the same job run twice safely?
 
-[![Two APIs, ten Bitcoin heights and one check before publishing.](https://pandevweb3.github.io/market-data-lab/watch.png)](https://pandevweb3.github.io/market-data-lab/watch.html)
+[![Seven CSV rows, two inserts and zero extra rows on replay.](https://pandevweb3.github.io/market-data-lab/automation.png)](https://pandevweb3.github.io/market-data-lab/automation.html)
+
+I tested a daily import on PostgreSQL 16. A seven-row file contained two valid new records, one repeat and four rejected rows. A second pass added nothing. I also built a restartable order sync and a stock-alert queue that holds an uncertain delivery for review.
+
+[Replay the three business cases](https://pandevweb3.github.io/market-data-lab/automation.html) · [Source and 20 offline tests](https://github.com/PanDevWeb3/business-automation-lab) · [PostgreSQL CI](https://github.com/PanDevWeb3/business-automation-lab/actions/workflows/checks.yml) · [Docker API acceptance guide](https://github.com/PanDevWeb3/python-backend-casebook/blob/main/HANDOFF.md)
+
+These independent examples use synthetic records and simulated API responses. The database verification runs against PostgreSQL.
+
+## Try a live check
 
 [Open the monitor](https://pandevweb3.github.io/market-data-lab/watch.html) · [Hourly Python runs](https://github.com/PanDevWeb3/market-data-lab/actions/workflows/bitcoin.yml) · [Read the implementation](https://github.com/PanDevWeb3/market-data-lab/blob/main/watch.py)
 
